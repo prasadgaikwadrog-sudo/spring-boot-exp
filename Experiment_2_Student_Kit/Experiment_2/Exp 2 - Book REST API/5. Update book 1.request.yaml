@@ -1,0 +1,14 @@
+$kind: http-request
+url: http://localhost:8080/api/books/1
+method: PUT
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "title": "Clean Code (Updated)",
+      "author": "Robert C. Martin",
+      "price": 34.99
+    }
+order: 5000

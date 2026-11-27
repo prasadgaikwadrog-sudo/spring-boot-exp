@@ -1,0 +1,10 @@
+/* Optional styling - files in src/main/resources/static are served as they are */
+body   { font-family: Arial, sans-serif; background: #f4f6f9; margin: 0; }
+.card  { background: #fff; width: 440px; margin: 50px auto; padding: 24px 32px;
+         border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,.12); }
+h2     { color: #1f3c88; margin-top: 0; }
+label  { display: inline-block; width: 100px; }
+input  { padding: 6px; width: 230px; }
+button { background: #1f3c88; color: #fff; border: 0; padding: 8px 18px; border-radius: 4px; cursor: pointer; }
+a      { color: #1f3c88; }
+.success { color: #1e8449; }

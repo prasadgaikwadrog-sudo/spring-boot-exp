@@ -1,0 +1,14 @@
+$kind: http-request
+url: http://localhost:8080/api/books
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "title": "Effective Java",
+      "author": "Joshua Bloch",
+      "price": 45.5
+    }
+order: 2000

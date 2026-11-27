@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE struts PUBLIC
+    "-//Apache Software Foundation//DTD Struts Configuration 2.5//EN"
+    "http://struts.apache.org/dtds/struts-2.5.dtd">
+
+<!--
+    struts.xml = the "router" of the application.
+    It maps every action name (URL) to a Java class + method, and every result name to a JSP.
+    Location: src/main/java  (Eclipse copies it to WEB-INF/classes, where Struts looks for it).
+-->
+<struts>
+    <package name="default" namespace="/" extends="struts-default">
+
+        <!-- Show the empty registration form -->
+        <action name="registerForm" class="com.example.action.RegistrationAction" method="execute">
+            <result name="input">/register.jsp</result>
+        </action>
+
+        <!-- Submit the registration form: validate() runs first, then register() -->
+        <action name="register" class="com.example.action.RegistrationAction" method="register">
+            <result name="success">/register-success.jsp</result>
+            <result name="input">/register.jsp</result>
+            <result name="error">/register.jsp</result>
+        </action>
+
+        <!-- Show the empty login form -->
+        <action name="loginForm" class="com.example.action.LoginAction" method="execute">
+            <result name="input">/login.jsp</result>
+        </action>
+
+        <!-- Submit the login form: validate() runs first, then doLogin() -->
+        <action name="login" class="com.example.action.LoginAction" method="doLogin">
+            <result name="success">/login-success.jsp</result>
+            <result name="input">/login.jsp</result>
+            <result name="error">/login.jsp</result>
+        </action>
+
+    </package>
+</struts>

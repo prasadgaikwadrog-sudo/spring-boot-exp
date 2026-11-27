@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Form</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<div class="card">
+    <h2>Enter Student Details</h2>
+
+    <!-- th:action  = URL the form is sent to (POST /submit)
+         th:object  = the model object "student" that the form is linked to
+         th:field   = links each input to one field of Student (sets name, id and value) -->
+    <form th:action="@{/submit}" th:object="${student}" method="post">
+        <p><label>Name:</label>
+           <input type="text" th:field="*{name}" required></p>
+
+        <p><label>Email:</label>
+           <input type="email" th:field="*{email}" required></p>
+
+        <p><label>Department:</label>
+           <input type="text" th:field="*{department}" required></p>
+
+        <button type="submit">Submit</button>
+    </form>
+</div>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Submission Successful</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<div class="card">
+    <h2 class="success">Student Information Submitted Successfully!</h2>
+
+    <!-- th:text prints the value that the controller put in the Model -->
+    <p><b>Name:</b>       <span th:text="${name}"></span></p>
+    <p><b>Email:</b>      <span th:text="${email}"></span></p>
+    <p><b>Department:</b> <span th:text="${department}"></span></p>
+
+    <a th:href="@{/form}">Go Back</a>
+</div>
+</body>
+</html>
